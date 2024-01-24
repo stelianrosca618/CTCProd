@@ -1,3 +1,5 @@
 ﻿node_modules
 application/vendor
 .OLDHtdoc
+config.bat
+node_modules

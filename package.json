@@ -2,14 +2,14 @@
   "name": "perfex",
   "version": "1.0.0",
   "scripts": {
-    "dev": "npm run development",
+    "dev": "node init && npm run development",
     "development": "mix",
     "watch": "mix watch",
     "watch-poll": "mix watch -- --watch-options-poll=1000",
     "hot": "mix watch --hot",
     "prod": "npm run production",
     "production": "mix --production",
-    "build": "mix --production && node build.mjs"
+    "build": "node init && mix --production && node build.mjs"
   },
   "devDependencies": {
     "@tailwindcss/nesting": "^0.0.0-insiders.565cd3e",
